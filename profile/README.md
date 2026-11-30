@@ -3,27 +3,36 @@
 We build local-first developer tools: software that runs on your machine, against
 your repositories, with the accounts you already pay for.
 
-## Nix Agents
+## kdr
 
-**[Nix Agents](https://btalabs.dev)** is a desktop workspace for coding agents.
-Real terminals, one git worktree per task, five modes — Agent, Code, Chat, Loop
-and Swarm — and the diff in reach before anything is merged. It runs the CLIs you
-already have: Claude Code, Codex, Gemini CLI, Copilot and around twenty more.
+**[kdr](https://github.com/BuildingTechAlternatives/kdr)** (said "coder") puts every
+coding agent side by side in one terminal: Claude Code, Codex, Gemini CLI, OpenCode,
+Antigravity, Copilot and more. It gives you workspaces, splits, drag & drop, one
+command line and themes. Quit it and the next start reopens your workspaces and
+conversations exactly as you left them.
 
-Windows x64 and ARM64 ship today; macOS and Linux are on the target list.
+```bash
+npm i -g kdr                                        # or
+brew install BuildingTechAlternatives/tap/kdr       # or
+curl -fsSL https://raw.githubusercontent.com/BuildingTechAlternatives/kdr/main/install.sh | sh
+```
 
-- [Product site](https://btalabs.dev)
-- [Download](https://btalabs.dev/download)
-- [Run Claude Code in the workspace](https://btalabs.dev/build-with/claude-code)
-- [Run Codex in the workspace](https://btalabs.dev/build-with/codex)
-- [Guides](https://btalabs.dev/blog)
-- [Comparisons](https://btalabs.dev/compare)
-- [Lab notes](https://btalabs.dev/news)
-- [Pricing](https://btalabs.dev/pricing)
+Linux, macOS and Windows (x86_64 and arm64). Free for personal, non-commercial use.
+**kdr Desktop**, the same idea as an app, is on its way.
+
+## Products
+
+| | What it is | |
+| --- | --- | --- |
+| **kdr** | every coding agent side by side, in your terminal | [repo](https://github.com/BuildingTechAlternatives/kdr) |
+| **Nix Agents** | desktop workspace for coding agents: real terminals, one git worktree per task | [btalabs.dev](https://btalabs.dev) · [repo](https://github.com/BuildingTechAlternatives/nix-agents) |
+| **OpenThorn** | free, browser-based, bring-your-own-key AI website builder | [repo](https://github.com/BuildingTechAlternatives/OpenThorn) |
+| **LyraScan** | sheet music to an interactive score (optical music recognition) | coming |
+| **Lyranix** | audio to MIDI, stem separation and a piano roll in the browser | coming |
 
 ## This organisation
 
 The public repositories here are the projects we can publish openly. Nix Agents
-itself is not open source — it is a fork of [Orca](https://github.com/stablyai/orca)
-(MIT, Lovecast Inc.), and [what that fork changed](https://btalabs.dev/compare/orca)
-is written out on the site rather than left to a diff.
+itself is not open source. It is a fork of [Orca](https://github.com/stablyai/orca)
+(MIT, Lovecast Inc.), and [the site describes what that fork changed](https://btalabs.dev/compare/orca)
+instead of leaving it to a diff.
